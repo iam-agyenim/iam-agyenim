@@ -32,13 +32,14 @@ SESSION = [
     ("gap",),
     ("cmd", "cat about.md"),
     ("out", [("study    ", BLUE, False), ("Interactive Media + CS @ NYU Abu Dhabi", FG, False)]),
-    ("out", [("focus    ", BLUE, False), ("NLP · ML evaluation · AI agents · full-stack apps", FG, False)]),
+    ("out", [("focus    ", BLUE, False), ("NLP \u00b7 ML evaluation \u00b7 AI agents \u00b7 interactive media & physical computing", FG, False)]),
     ("out", [("approach ", BLUE, False), ("build the whole system, then measure if it really works", FG, False)]),
     ("out", [("offline  ", BLUE, False), ("singer & pianist", FG, False)]),
     ("gap",),
     ("cmd", "ls ~/projects"),
     ("out", [("ai-news-platform/    ", BLUE, True), ("aircraft-belt-defects/    ", BLUE, True),
-             ("graphloc/    ", BLUE, True), ("wisp/", BLUE, True)]),
+             ("graphloc/    ", BLUE, True), ("wisp/    ", BLUE, True),
+             ("disco-house/", BLUE, True)]),
     ("gap",),
     ("cmd", "./results --latest"),
     ("out", [("✓ ", GREEN, True), ("ai-news-platform       ", FG, True),
@@ -126,9 +127,9 @@ def terminal() -> str:
     lights = "".join(f'<circle cx="{44 + i * 22}" cy="42" r="6.5" fill="{c}"/>'
                      for i, c in enumerate(("#ff5f57", "#febc2e", "#28c840")))
     aria = ("Terminal session. whoami: Richmond Agyenim-Boateng. About: Interactive Media and Computer Science "
-            "at NYU Abu Dhabi; focus on NLP, ML evaluation, AI agents and full-stack apps; singer and pianist. "
+            "at NYU Abu Dhabi; focus on NLP, ML evaluation, AI agents, interactive media and physical computing; singer and pianist. "
             "Projects: ai-news-platform (99.1% on BBC News, 77% on live 2026 headlines), aircraft-belt-defects "
-            "(F1 0.751, top 5% of checks catch 89% of defects), graphloc (in progress), wisp.")
+            "(F1 0.751, top 5% of checks catch 89% of defects), graphloc (in progress), wisp, disco-house.")
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{esc(aria)}">
 <style>{style}</style>
 <defs>
