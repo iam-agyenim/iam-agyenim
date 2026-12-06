@@ -43,7 +43,7 @@ SESSION = [
     ("gap",),
     ("cmd", "./results --latest"),
     ("out", [("✓ ", GREEN, True), ("ai-news-platform       ", FG, True),
-             ("99.1% on BBC News · 77% on live 2026 headlines", MUTED, False)]),
+             ("98–99% on BBC News · 73–77% on 2026 headlines", MUTED, False)]),
     ("out", [("✓ ", GREEN, True), ("aircraft-belt-defects  ", FG, True),
              ("F1 0.751 · top 5% of checks catch 89% of defects", MUTED, False)]),
     ("out", [("● ", ORANGE, True), ("graphloc               ", FG, True),
@@ -128,7 +128,7 @@ def terminal() -> str:
                      for i, c in enumerate(("#ff5f57", "#febc2e", "#28c840")))
     aria = ("Terminal session. whoami: Richmond Agyenim-Boateng. About: Interactive Media and Computer Science "
             "at NYU Abu Dhabi; focus on NLP, ML evaluation, AI agents, interactive media and physical computing; singer and pianist. "
-            "Projects: ai-news-platform (99.1% on BBC News, 77% on live 2026 headlines), aircraft-belt-defects "
+            "Projects: ai-news-platform (98–99% on BBC News, 73–77% on live 2026 headlines), aircraft-belt-defects "
             "(F1 0.751, top 5% of checks catch 89% of defects), graphloc (in progress), wisp, disco-house.")
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{esc(aria)}">
 <style>{style}</style>
