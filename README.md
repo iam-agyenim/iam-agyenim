@@ -1,4 +1,4 @@
-<img src="assets/terminal.svg" width="100%" alt="Terminal session. whoami: Richmond Agyenim-Boateng. About: AI engineering and interactive media at NYU Abu Dhabi; focus on NLP, ML evaluation, AI agents and full-stack apps; builds whole systems and measures whether they work; singer and pianist. Projects: ai-news-platform (99.1% on BBC News, 77% on live 2026 headlines), aircraft-belt-defects (F1 0.751, top 5% of checks catch 89% of defects), graphloc (bug localization on SWE-bench Lite, in progress), wisp.">
+<img src="assets/terminal.svg" width="100%" alt="Terminal session. whoami: Richmond Agyenim-Boateng. About: Interactive Media and Computer Science at NYU Abu Dhabi; focus on NLP, ML evaluation, AI agents and full-stack apps; builds whole systems and measures whether they work; singer and pianist. Projects: ai-news-platform (99.1% on BBC News, 77% on live 2026 headlines), aircraft-belt-defects (F1 0.751, top 5% of checks catch 89% of defects), graphloc (bug localization on SWE-bench Lite, in progress), wisp.">
 
 <p align="center">
   <a href="https://iam-agyenim.github.io"><img src="assets/button-website.svg" height="46" alt="Website"></a>&nbsp;
