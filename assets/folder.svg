@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 76" width="96" height="76" role="img" aria-label="project folder"><defs>
-  <linearGradient id="folderBack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aaef0"/><stop offset="1" stop-color="#3f93dc"/></linearGradient>
-  <linearGradient id="folderFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd0ff"/><stop offset="1" stop-color="#5fb4f5"/></linearGradient>
-</defs><path d="M11 16 q0 -8 8 -8 h22.2 l8 8 h27.799999999999997 q8 0 8 8 v6 h-74 z" fill="url(#folderBack)"/><rect x="11" y="20" width="74" height="42.76" rx="7" fill="url(#folderFront)"/><rect x="12" y="20" width="72" height="1.5" fill="#ffffff" opacity=".55"/></svg>
